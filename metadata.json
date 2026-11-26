@@ -1,0 +1,6 @@
+{
+  "name": "Table & Dine — Restaurant Table Reservation & Food Ordering System",
+  "description": "Comprehensive restaurant management system featuring table reservations, real-time food ordering, kitchen order tracking, itemized billing, admin & staff operational consoles, and complete Java OOPJ/Maven/MySQL backend architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
